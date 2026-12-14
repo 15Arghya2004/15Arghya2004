@@ -12,25 +12,7 @@ Focused on detection engineering, security automation and container hardening. N
 
 **Reach me:** 15arghya.mahajan@gmail.com · [LinkedIn](https://www.linkedin.com/in/arghya-mahajan)
 
-## Projects
 
-### [DfNetX — Sentrix Core](https://github.com/15Arghya2004/DfNetX-Core-ShowCase-)
-
-Autonomous SOAR platform. Six-stage detection pipeline, MITRE ATT&CK mapping, 26-feature online-SGD risk scoring, Markov attack-path forecasting, a four-worker playbook engine and 40+ REST endpoints. Ships as an eight-container Docker Compose deployment.
-
-`Python` `FastAPI` `Docker` `Suricata` `Wazuh` `SQLite` `NumPy`
-
-### [SpectRaven](https://github.com/15Arghya2004/SpectRaven)
-
-Modular network scanner and vulnerability assessment tool. ARP and ping host discovery, TCP connect and SYN scans, banner grabbing, CVE lookup, misconfiguration checks, and JSON/HTML/PDF reports.
-
-`Python` `Sockets` `CLI`
-
-### [LinkState](https://github.com/suryakantighosh/LinkState) (collaboration)
-
-Browser-native network simulation platform with a deterministic L2/L3 engine covering VLANs, STP, OSPF, EIGRP, BGP, NAT and ACLs, plus a Cisco-style CLI and .pcap export for Wireshark.
-
-`Python` `FastAPI` `JavaScript`
 
 ## Tools I actually use
 
